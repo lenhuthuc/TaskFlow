@@ -23,6 +23,7 @@ export default function Login() {
     try {
       const res = await authApi.login(loginForm);
       if (res.status === 200 || res.status === 201) {
+        localStorage.setItem("token", res.data.token);
         alert("Đăng nhập thành công");
         navigate("/databoard")
       }

@@ -52,7 +52,7 @@ export default function Register() {
   }
 
   return (
-    <form className="min-h-screen bg-[#f7f7f5] flex items-center justify-center p-4 font-sans text-gray-800" onSubmit={handleSubmit}>
+    <div className="min-h-screen bg-[#f7f7f5] flex items-center justify-center p-4 font-sans text-gray-800">
       <div className="bg-white w-full max-w-[360px] p-8 rounded-[20px] shadow-sm border border-gray-100">
         
         {/* Logo */}
@@ -69,7 +69,7 @@ export default function Register() {
         </h2>
 
         {/* FORM */}
-        <div className="flex flex-col gap-4">
+        <form onSubmit={handleSubmit} className="flex flex-col gap-4">
           
           {/* Form Register: Full Name */}
             <div>
@@ -130,7 +130,7 @@ export default function Register() {
               </label>
             </div>
 
-          <button className="w-full bg-[#2a7373] text-white py-2.5 rounded-md font-medium mt-2 hover:bg-[#225c5c] transition-colors">
+          <button type="submit" className="w-full bg-[#2a7373] text-white py-2.5 rounded-md font-medium mt-2 hover:bg-[#225c5c] transition-colors">
             Register
           </button>
 
@@ -145,8 +145,8 @@ export default function Register() {
             </Link>
           </div>
 
-        </div>
+        </form>
       </div>
-    </form>
+    </div>
   );
 }

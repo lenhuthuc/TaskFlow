@@ -5,13 +5,13 @@ const noteApi = {
         return axiosClient.get("user/me/databoard")
     },
     cretaeTask: (dataForm) => {
-        return axiosClient.post("notes/", dataForm);
+        return axiosClient.post("/notes", dataForm);
     },
     updateTask: (dataForm, id) => {
-        return axiosClient.put(`notes/${id}`, dataForm);
+        return axiosClient.put(`/notes/${id}`, dataForm);
     },
     deleteTask: (id) => {
-        return axiosClient.delete(`notes/${id}`, dataForm);
+        return axiosClient.delete(`/notes/${id}`);
     }
 }
 
