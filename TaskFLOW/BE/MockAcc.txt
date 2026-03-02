@@ -1,0 +1,49 @@
+{
+  "name": "ThucLN",
+  "email": "thuc.dev@taskflow.vn",
+  "password": "Password@123",
+  "confirm_password": "Password@123"
+}
+
+{
+  "name": "Admin",
+  "email": "admin@gmail.com",
+  "password": "StrongPassword123!",
+  "confirm_password": "WrongPassword321"
+}
+
+{
+  "name": "A",
+  "email": "thuc-email-sai-dinh-dang",
+  "password": "Password@123",
+  "confirm_password": "Password@123"
+}
+
+{
+  "name": "ThucDepTraiNhatVinhBacBo",
+  "email": "test@gmail.com",
+  "password": "Password@123",
+  "confirm_password": "Password@123"
+}
+
+
+{
+  "name": "MinhAn",
+  "email": "minhan.dev@gmail.com",
+  "password": "Dev@2026",
+  "confirm_password": "Dev@2026"
+}
+
+{
+  "name": "GiaBao",
+  "email": "giabao99@yahoo.com",
+  "password": "Bao@1234",
+  "confirm_password": "Bao@1234"
+}
+
+{
+  "name": "QuangVu",
+  "email": "quangvu.dev@outlook.com",
+  "password": "Vu@2026Dev",
+  "confirm_password": "Vu@2026Dev"
+}
